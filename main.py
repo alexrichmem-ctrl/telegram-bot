@@ -8,7 +8,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.storage.memory import MemoryStorage
 import asyncio
 from kb import kb
-
+#импотрирова
 bot = Bot(
     token='8415778359:AAELPrwutXjrTLA7nkX6qutqt0dfiLyAO4Y',
     default=DefaultBotProperties(parse_mode=ParseMode.HTML)
