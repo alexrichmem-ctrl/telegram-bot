@@ -5,6 +5,7 @@ kb = ReplyKeyboardMarkup(
         [
             KeyboardButton(text="Menu"),
             KeyboardButton(text="About us"),
+            KeyboardButton(text="Contacts")
         ],
     ],
     resize_keyboard=True,
